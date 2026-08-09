@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-ink: #14213d;
+  --color-ink-light: #223159;
+  --color-paper: #f7f6f2;
+  --color-paper-dim: #eeece5;
+  --color-slate: #5c6470;
+  --color-amber: #f4a100;
+  --color-amber-dark: #c67f00;
+  --color-red: #e5484d;
+  --color-red-bg: #fdeceb;
+  --color-yellow: #e0a100;
+  --color-yellow-bg: #fdf3dc;
+  --color-green: #2e9e5b;
+  --color-green-bg: #e9f7ef;
+  --color-line: #dcd9d0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Stamped ticket ID look */
+.ticket-stamp {
+  font-family: var(--font-mono);
+  letter-spacing: 0.03em;
+  border: 1.5px dashed var(--color-ink);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  display: inline-block;
+  transform: rotate(-1.5deg);
+}
+
+/* Leaflet marker/popup polish */
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  font-family: var(--font-body);
+}
+.leaflet-container {
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-paper-dim);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 999px;
+}
