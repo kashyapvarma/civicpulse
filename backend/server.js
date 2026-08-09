@@ -198,6 +198,4 @@ app.get("/api/stats", (req, res) => {
 
 app.get("/api/health", (req, res) => res.json({ ok: true }));
 
-app.listen(PORT, () => {
-  console.log(`CivicPulse API running on http://localhost:${PORT}`);
-});
+export default app;
